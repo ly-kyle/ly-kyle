@@ -10,7 +10,7 @@ Freelance web developer focused on WordPress architecture and business informati
 
 💬 &nbsp;Ask me about **Web Design**  
 😄 &nbsp;Pronouns: **he/him**  
-⚡ &nbsp;Fun fact: **Always locked in😎**
+⚡ &nbsp;Fun fact: **Always gets the job done**
 
 ### 🛠️ Tech Stack
 
