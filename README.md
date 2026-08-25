@@ -6,7 +6,7 @@
 
 ### 🚀 About Me
 
-Freelance web developer focused on WordPress architecture and business information technology
+Just a guy with a dream and passion to build
 
 🌱 &nbsp;I'm currently learning **Game development**  
 😄 &nbsp;Pronouns: **he/him**  
